@@ -1,0 +1,5 @@
+@EndUserText.label: 'Service Definition for Excel Upload'
+define service ZEXPOSE_EXCEL_UPLOAD {
+  expose ZCEXCEL_USER as XLHead;
+  expose ZCEXCEL_DATA as XLData;
+}
