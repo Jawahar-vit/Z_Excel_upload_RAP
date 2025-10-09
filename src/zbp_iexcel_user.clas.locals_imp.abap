@@ -45,7 +45,7 @@ CLASS lhc_XLHead IMPLEMENTATION.
           lv_content      TYPE string,
           lo_table_descr  TYPE REF TO cl_abap_tabledescr,
           lo_struct_descr TYPE REF TO cl_abap_structdescr,
-          lt_excel        TYPE STANDARD TABLE OF zmaks_cl_bp_xl_user=>gty_gr_xl,
+          lt_excel        TYPE STANDARD TABLE OF zbp_iexcel_user=>gty_gr_xl,
           lt_data         TYPE TABLE FOR CREATE ziexcel_user\_XLData,
           lv_index        TYPE sy-index.
 
